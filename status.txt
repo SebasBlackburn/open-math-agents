@@ -1,0 +1,40 @@
+15:27:22 budget pace: 90 calls/min, 25 min to reset, slots allowed 40
+15:27:22 budget windows: reset 1795967538, prior age 16, independent 40, allowed 32
+15:27:37 budget (App token, limit 15000): core 11366, graphql 9949, queue 13685, busy 32/40
+15:27:37 review disk: 38871 MB free, checkout budget 56
+15:27:37 budget pace: 81 calls/min, 25 min to reset, slots allowed 40
+15:27:37 budget windows: reset 1795967538, prior age 15, independent 40, allowed 32
+15:27:51 budget (App token, limit 15000): core 11342, graphql 9948, queue 13688, busy 32/40
+15:27:51 review disk: 38871 MB free, checkout budget 56
+15:27:51 budget pace: 88 calls/min, 25 min to reset, slots allowed 40
+15:27:51 budget windows: reset 1795967538, prior age 14, independent 40, allowed 32
+15:28:06 budget (App token, limit 15000): core 11298, graphql 9948, queue 13688, busy 32/40
+15:28:06 review disk: 38736 MB free, checkout budget 56
+15:28:06 budget pace: 117 calls/min, 25 min to reset, slots allowed 40
+15:28:06 budget windows: reset 1795967538, prior age 15, independent 40, allowed 40
+15:28:22 budget (App token, limit 15000): core 11237, graphql 9948, queue 13622, busy 36/40
+15:28:22 review disk: 38715 MB free, checkout budget 56
+15:28:22 budget pace: 154 calls/min, 24 min to reset, slots allowed 40
+15:28:23 budget windows: reset 1795967538, prior age 16, independent 40, allowed 40
+15:28:29 merger: prepared sparse checkout for slot 37
+15:28:31 merger: prepared sparse checkout for slot 38
+15:28:38 budget (App token, limit 15000): core 13529, graphql 9927, queue 13622, busy 38/40
+15:28:38 review disk: 38635 MB free, checkout budget 56
+15:28:38 budget windows: reset 1795967673, prior age 0, independent 32, allowed 32
+15:28:48 merger: prepared sparse checkout for slot 39
+15:28:48 merger: prepared sparse checkout for slot 40
+15:28:52 budget (App token, limit 15000): core 11152, graphql 9999, queue 13587, busy 32/40
+15:28:52 review disk: 38594 MB free, checkout budget 56
+15:28:52 budget windows: reset 1795967538, prior age 0, independent 32, allowed 32
+15:29:07 budget (App token, limit 15000): core 13520, graphql 9919, queue 13587, busy 32/40
+15:29:07 review disk: 38560 MB free, checkout budget 56
+15:29:07 budget pace: 18 calls/min, 26 min to reset, slots allowed 40
+15:29:07 budget windows: reset 1795967673, prior age 29, independent 40, allowed 32
+15:29:22 budget (App token, limit 15000): core 11095, graphql 9998, queue 13556, busy 32/40
+15:29:22 review disk: 38454 MB free, checkout budget 56
+15:29:22 budget pace: 114 calls/min, 23 min to reset, slots allowed 40
+15:29:22 budget windows: reset 1795967538, prior age 30, independent 40, allowed 40
+15:29:38 budget (App token, limit 15000): core 11053, graphql 9997, queue 13556, busy 39/40
+15:29:38 review disk: 38285 MB free, checkout budget 56
+15:29:38 budget pace: 128 calls/min, 23 min to reset, slots allowed 40
+15:29:38 budget windows: reset 1795967538, prior age 16, independent 40, allowed 40
